@@ -1,0 +1,12 @@
+{
+  "name": "locucao-turbo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Async wrapper na frente do backend locucao-ja para resolver timeout de geracao de audio",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
